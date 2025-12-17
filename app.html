@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Viagens dos Sonhos - Agência de Viagens</title>
+    <title>🔥 ÚLTIMA CHANCE! Oferta Expira em Minutos!</title>
     <style>
         * {
             margin: 0;
@@ -12,412 +12,503 @@
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            color: #333;
-            line-height: 1.6;
+            font-family: 'Arial Black', Arial, sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+            background: #000;
         }
 
-        /* Header */
-        .header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            padding: 1rem 0;
+        /* Floating Button */
+        .floating-btn {
             position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        .header-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 1.8rem;
+            bottom: 20px;
+            right: 20px;
+            z-index: 10000;
+            background: linear-gradient(45deg, #ff0000, #ff6600);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 50px;
+            font-size: 1.2rem;
             font-weight: bold;
-            color: white;
-        }
-
-        .nav-menu {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        .nav-menu a {
-            color: white;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.5);
+            animation: pulse 1.5s infinite;
+            border: 3px solid #fff;
             text-decoration: none;
-            font-weight: 500;
-            transition: opacity 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
 
-        .nav-menu a:hover {
-            opacity: 0.8;
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        /* Top Alert Bar */
+        .alert-bar {
+            background: linear-gradient(90deg, #ff0000, #ff6600, #ff0000);
+            background-size: 200% 100%;
+            animation: gradient 3s ease infinite;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+            border-bottom: 3px solid #fff;
+        }
+
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .alert-bar span {
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 50%, 100% { opacity: 1; }
+            25%, 75% { opacity: 0.5; }
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            padding: 150px 2rem 100px;
+            background: linear-gradient(135deg, #000000 0%, #1a0000 100%);
+            padding: 80px 20px;
             text-align: center;
-            color: white;
-            margin-top: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle, rgba(255,0,0,0.2) 0%, transparent 70%);
+            animation: pulse-bg 2s infinite;
+        }
+
+        @keyframes pulse-bg {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .urgent-badge {
+            background: #ff0000;
+            color: #fff;
+            padding: 10px 30px;
+            display: inline-block;
+            border-radius: 50px;
+            font-size: 1rem;
+            margin-bottom: 20px;
+            animation: shake 0.5s infinite;
+            border: 2px solid #fff;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
         }
 
         .hero h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            text-shadow: 0 0 20px #ff0000;
+            line-height: 1.2;
+        }
+
+        .hero .highlight {
+            color: #ff6600;
+            font-size: 5rem;
+            display: block;
+            text-shadow: 0 0 30px #ff6600;
         }
 
         .hero p {
-            font-size: 1.5rem;
-            margin-bottom: 2rem;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #ffcc00;
         }
 
+        /* Timer */
+        .timer-container {
+            background: linear-gradient(45deg, #ff0000, #cc0000);
+            padding: 40px 20px;
+            margin: 40px auto;
+            max-width: 800px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(255, 0, 0, 0.5);
+            border: 3px solid #fff;
+        }
+
+        .timer-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            animation: blink 1s infinite;
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .timer-box {
+            background: #000;
+            padding: 20px 30px;
+            border-radius: 10px;
+            min-width: 120px;
+            border: 2px solid #ff6600;
+        }
+
+        .timer-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #ff6600;
+        }
+
+        .timer-label {
+            font-size: 1rem;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        /* CTA Button */
         .cta-button {
-            background: #4CAF50;
-            color: white;
-            padding: 1rem 3rem;
-            font-size: 1.2rem;
+            background: linear-gradient(45deg, #00ff00, #00cc00);
+            color: #000;
+            padding: 25px 60px;
+            font-size: 2rem;
             border: none;
             border-radius: 50px;
             cursor: pointer;
-            transition: transform 0.3s, box-shadow 0.3s;
+            font-weight: bold;
+            text-transform: uppercase;
+            box-shadow: 0 10px 30px rgba(0, 255, 0, 0.5);
+            animation: pulse-green 1.5s infinite;
+            border: 4px solid #fff;
+            margin: 20px;
             text-decoration: none;
             display: inline-block;
         }
 
+        @keyframes pulse-green {
+            0%, 100% { transform: scale(1); box-shadow: 0 10px 30px rgba(0, 255, 0, 0.5); }
+            50% { transform: scale(1.05); box-shadow: 0 15px 40px rgba(0, 255, 0, 0.8); }
+        }
+
         .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            transform: scale(1.1);
+            background: linear-gradient(45deg, #00ff00, #00ff66);
         }
 
-        /* Search Box */
-        .search-section {
-            max-width: 1000px;
-            margin: -50px auto 0;
-            background: white;
-            padding: 2rem;
+        /* Price Section */
+        .price-section {
+            background: #0a0a0a;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .old-price {
+            font-size: 2.5rem;
+            text-decoration: line-through;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .new-price {
+            font-size: 5rem;
+            color: #00ff00;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px #00ff00;
+        }
+
+        .discount-badge {
+            background: #ff0000;
+            color: #fff;
+            padding: 15px 40px;
+            display: inline-block;
             border-radius: 10px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-            position: relative;
-            z-index: 100;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            transform: rotate(-5deg);
+            border: 3px solid #fff;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.5);
         }
 
-        .search-form {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-            align-items: end;
+        /* Benefits Section */
+        .benefits {
+            background: linear-gradient(135deg, #1a0000 0%, #000000 100%);
+            padding: 80px 20px;
         }
 
-        .form-group {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .form-group label {
-            margin-bottom: 0.5rem;
-            font-weight: 600;
-            color: #555;
-        }
-
-        .form-group input,
-        .form-group select {
-            padding: 0.8rem;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-            font-size: 1rem;
-        }
-
-        .search-button {
-            background: #4CAF50;
-            color: white;
-            padding: 0.8rem 2rem;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 1rem;
-            font-weight: 600;
-            transition: background 0.3s;
-        }
-
-        .search-button:hover {
-            background: #45a049;
-        }
-
-        /* Offers Section */
-        .offers {
-            padding: 80px 2rem;
-            background: #f9f9f9;
-        }
-
-        .container {
+        .benefits-container {
             max-width: 1200px;
             margin: 0 auto;
         }
 
-        .section-title {
+        .benefits h2 {
             text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-            color: #333;
+            font-size: 3rem;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            color: #ff6600;
+            text-shadow: 0 0 20px #ff6600;
         }
 
-        .section-subtitle {
-            text-align: center;
-            font-size: 1.2rem;
-            color: #666;
-            margin-bottom: 3rem;
-        }
-
-        .offers-grid {
+        .benefits-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-            margin-bottom: 3rem;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
         }
 
-        .offer-card {
-            background: white;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
+        .benefit-card {
+            background: rgba(255, 102, 0, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #ff6600;
+            transition: transform 0.3s;
         }
 
-        .offer-card:hover {
+        .benefit-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            background: rgba(255, 102, 0, 0.2);
         }
 
-        .offer-image {
-            height: 200px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .benefit-title {
             font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #ff6600;
+        }
+
+        .benefit-text {
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+
+        /* Urgency Section */
+        .urgency-section {
+            background: linear-gradient(45deg, #ff0000, #cc0000);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .urgency-text {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            animation: blink 1s infinite;
+        }
+
+        .stock-alert {
+            background: #000;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border: 2px solid #fff;
+        }
+
+        .stock-alert .number {
+            color: #ff0000;
+            font-size: 2.5rem;
             font-weight: bold;
         }
 
-        .offer-content {
-            padding: 1.5rem;
+        /* Testimonials */
+        .testimonials {
+            background: #0a0a0a;
+            padding: 80px 20px;
         }
 
-        .offer-title {
+        .testimonials h2 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 50px;
+            color: #00ff00;
+            text-shadow: 0 0 20px #00ff00;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: rgba(0, 255, 0, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #00ff00;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #00ff00;
+            font-size: 1.2rem;
+        }
+
+        .testimonial-stars {
+            color: #ffcc00;
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+
+        /* Guarantee Section */
+        .guarantee {
+            background: linear-gradient(135deg, #1a0000 0%, #000000 100%);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .guarantee-badge {
+            background: #00ff00;
+            color: #000;
+            padding: 40px;
+            border-radius: 50%;
+            display: inline-block;
+            font-size: 2rem;
+            font-weight: bold;
+            width: 250px;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin-bottom: 30px;
+            border: 5px solid #fff;
+            box-shadow: 0 10px 40px rgba(0, 255, 0, 0.5);
+        }
+
+        .guarantee-text {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: #0a0a0a;
+            padding: 80px 20px;
+        }
+
+        .faq h2 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 50px;
+            color: #ff6600;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(255, 102, 0, 0.1);
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: 2px solid #ff6600;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
             font-size: 1.3rem;
-            margin-bottom: 0.5rem;
-            color: #333;
-        }
-
-        .offer-description {
-            color: #666;
-            margin-bottom: 1rem;
-            font-size: 0.95rem;
-        }
-
-        .offer-price {
+            cursor: pointer;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
-        .price {
-            font-size: 1.5rem;
-            color: #4CAF50;
-            font-weight: bold;
+        .faq-question:hover {
+            background: rgba(255, 102, 0, 0.2);
         }
 
-        .price-label {
-            font-size: 0.85rem;
-            color: #999;
+        .faq-answer {
+            padding: 0 20px 20px;
+            font-size: 1.1rem;
+            color: #ccc;
+            line-height: 1.6;
         }
 
-        /* Destinations Section */
-        .destinations {
-            padding: 80px 2rem;
-            background: white;
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(45deg, #ff0000, #ff6600);
+            padding: 100px 20px;
+            text-align: center;
         }
 
-        .destinations-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
+        .final-cta h2 {
+            font-size: 4rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            animation: blink 1s infinite;
         }
 
-        .destination-card {
-            height: 300px;
-            border-radius: 10px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        /* Sticky Bar */
+        .sticky-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(90deg, #ff0000, #ff6600);
+            padding: 20px;
+            text-align: center;
+            z-index: 9998;
+            border-top: 3px solid #fff;
             display: flex;
+            justify-content: space-around;
             align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 2rem;
-            font-weight: bold;
-            cursor: pointer;
-            transition: transform 0.3s;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            flex-wrap: wrap;
+            gap: 20px;
         }
 
-        .destination-card:hover {
-            transform: scale(1.05);
-        }
-
-        .destination-card:nth-child(1) {
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-        }
-
-        .destination-card:nth-child(2) {
-            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-        }
-
-        .destination-card:nth-child(3) {
-            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
-        }
-
-        .destination-card:nth-child(4) {
-            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
-        }
-
-        .destination-card:nth-child(5) {
-            background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
-        }
-
-        .destination-card:nth-child(6) {
-            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
-        }
-
-        /* Features Section */
-        .features {
-            padding: 80px 2rem;
-            background: #2c3e50;
-            color: white;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 3rem;
-            margin-top: 3rem;
-        }
-
-        .feature-card {
-            text-align: center;
-            padding: 2rem;
-            background: rgba(255,255,255,0.1);
-            border-radius: 10px;
-            transition: background 0.3s;
-        }
-
-        .feature-card:hover {
-            background: rgba(255,255,255,0.15);
-        }
-
-        .feature-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-        }
-
-        .feature-title {
+        .sticky-bar-text {
             font-size: 1.5rem;
-            margin-bottom: 1rem;
+            font-weight: bold;
         }
 
-        .feature-description {
-            color: #ddd;
-        }
-
-        /* Newsletter Section */
-        .newsletter {
-            padding: 80px 2rem;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            text-align: center;
-        }
-
-        .newsletter-form {
-            max-width: 600px;
-            margin: 2rem auto 0;
-            display: flex;
-            gap: 1rem;
-        }
-
-        .newsletter-input {
-            flex: 1;
-            padding: 1rem;
-            border: none;
-            border-radius: 5px;
-            font-size: 1rem;
-        }
-
-        .newsletter-button {
-            padding: 1rem 2rem;
-            background: #4CAF50;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-weight: 600;
-            transition: background 0.3s;
-        }
-
-        .newsletter-button:hover {
-            background: #45a049;
-        }
-
-        /* Footer */
-        .footer {
-            background: #1a1a1a;
-            color: white;
-            padding: 3rem 2rem 1rem;
-        }
-
-        .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .footer-section h3 {
-            margin-bottom: 1rem;
-            color: #4CAF50;
-        }
-
-        .footer-section ul {
-            list-style: none;
-        }
-
-        .footer-section ul li {
-            margin-bottom: 0.5rem;
-        }
-
-        .footer-section a {
-            color: #ddd;
+        .sticky-bar-btn {
+            background: #00ff00;
+            color: #000;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: bold;
             text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .footer-section a:hover {
-            color: #4CAF50;
-        }
-
-        .footer-bottom {
-            text-align: center;
-            padding-top: 2rem;
-            border-top: 1px solid #333;
-            color: #999;
+            border: 3px solid #fff;
+            animation: pulse-green 1.5s infinite;
         }
 
         /* Responsive */
@@ -426,305 +517,368 @@
                 font-size: 2.5rem;
             }
 
+            .hero .highlight {
+                font-size: 3rem;
+            }
+
             .hero p {
+                font-size: 1.3rem;
+            }
+
+            .cta-button {
+                font-size: 1.5rem;
+                padding: 20px 40px;
+            }
+
+            .new-price {
+                font-size: 3rem;
+            }
+
+            .timer-box {
+                min-width: 80px;
+                padding: 15px 20px;
+            }
+
+            .timer-number {
+                font-size: 2rem;
+            }
+
+            .floating-btn {
+                bottom: 80px;
+                padding: 15px 20px;
+                font-size: 1rem;
+            }
+
+            .sticky-bar {
+                flex-direction: column;
+                padding: 15px;
+            }
+
+            .sticky-bar-text {
                 font-size: 1.2rem;
             }
+        }
 
-            .nav-menu {
-                display: none;
-            }
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s forwards;
+        }
 
-            .search-form {
-                grid-template-columns: 1fr;
-            }
-
-            .newsletter-form {
-                flex-direction: column;
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
             }
         }
     </style>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <div class="header-container">
-            <div class="logo">✈️ Viagens dos Sonhos</div>
-            <nav>
-                <ul class="nav-menu">
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#ofertas">Ofertas</a></li>
-                    <li><a href="#destinos">Destinos</a></li>
-                    <li><a href="#pacotes">Pacotes</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero" id="inicio">
-        <h1>Réveillon 2026</h1>
-        <p>As Melhores Ofertas Para Si!</p>
-        <a href="#ofertas" class="cta-button">Descubra Agora</a>
-    </section>
-
-    <!-- Search Box -->
-    <div class="container">
-        <div class="search-section">
-            <form class="search-form">
-                <div class="form-group">
-                    <label>Origem</label>
-                    <input type="text" placeholder="De onde você parte?">
-                </div>
-                <div class="form-group">
-                    <label>Destino</label>
-                    <input type="text" placeholder="Para onde vai?">
-                </div>
-                <div class="form-group">
-                    <label>Data de Ida</label>
-                    <input type="date">
-                </div>
-                <div class="form-group">
-                    <label>Data de Volta</label>
-                    <input type="date">
-                </div>
-                <div class="form-group">
-                    <label>Pessoas</label>
-                    <select>
-                        <option>1 Pessoa</option>
-                        <option>2 Pessoas</option>
-                        <option>3 Pessoas</option>
-                        <option>4+ Pessoas</option>
-                    </select>
-                </div>
-                <button type="button" class="search-button">Pesquisar</button>
-            </form>
-        </div>
+    <!-- Alert Bar -->
+    <div class="alert-bar">
+        <span>🔥 ATENÇÃO!</span> Última chance de garantir essa oferta! <span>⏰ VAGAS LIMITADAS!</span>
     </div>
 
-    <!-- Offers Section -->
-    <section class="offers" id="ofertas">
-        <div class="container">
-            <h2 class="section-title">As Melhores Ofertas para Si</h2>
-            <p class="section-subtitle">Pacotes especiais com os melhores preços</p>
+    <!-- Floating Button -->
+    <a href="#comprar" class="floating-btn">
+        👉 COMPRAR AGORA!
+    </a>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="urgent-badge">⚠️ OFERTA EXCLUSIVA - APENAS HOJE!</div>
+            <h1>
+                VOCÊ ESTÁ A UM CLIQUE
+                <span class="highlight">DA MUDANÇA</span>
+                QUE SEMPRE QUIS!
+            </h1>
+            <p>Não deixe essa oportunidade escapar!</p>
             
-            <div class="offers-grid">
-                <div class="offer-card">
-                    <div class="offer-image">Passagem de Ano Portugal</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Passagem de Ano Portugal</h3>
-                        <p class="offer-description">Celebre a chegada do novo ano nas melhores cidades portuguesas</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€599</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
+            <!-- Timer -->
+            <div class="timer-container">
+                <div class="timer-title">⏰ A OFERTA EXPIRA EM:</div>
+                <div class="timer">
+                    <div class="timer-box">
+                        <div class="timer-number" id="hours">00</div>
+                        <div class="timer-label">Horas</div>
+                    </div>
+                    <div class="timer-box">
+                        <div class="timer-number" id="minutes">00</div>
+                        <div class="timer-label">Minutos</div>
+                    </div>
+                    <div class="timer-box">
+                        <div class="timer-number" id="seconds">00</div>
+                        <div class="timer-label">Segundos</div>
                     </div>
                 </div>
+            </div>
 
-                <div class="offer-card">
-                    <div class="offer-image">Escapadela a Dois</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Escapadela a Dois</h3>
-                        <p class="offer-description">Momentos românticos nos destinos mais encantadores</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€449</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
-                    </div>
+            <a href="#comprar" class="cta-button">👉 QUERO GARANTIR MINHA VAGA AGORA!</a>
+        </div>
+    </section>
+
+    <!-- Price Section -->
+    <section class="price-section" id="comprar">
+        <h2 style="font-size: 3rem; margin-bottom: 30px;">💰 PREÇO ESPECIAL APENAS HOJE!</h2>
+        <div class="old-price">De R$ 1.997,00</div>
+        <div class="discount-badge">🔥 75% OFF!</div>
+        <div class="new-price">R$ 497,00</div>
+        <p style="font-size: 1.5rem; margin-bottom: 30px;">Ou 12x de R$ 49,70 sem juros</p>
+        <a href="#" class="cta-button">👉 SIM! QUERO APROVEITAR AGORA!</a>
+        
+        <div class="stock-alert" style="margin-top: 40px;">
+            ⚠️ ATENÇÃO: Restam apenas <span class="number" id="stock">23</span> vagas!
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="benefits-container">
+            <h2>🎁 VEJA TUDO QUE VOCÊ VAI RECEBER:</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">🎯</div>
+                    <div class="benefit-title">Método Completo</div>
+                    <div class="benefit-text">Sistema passo a passo testado e comprovado com mais de 10.000 alunos</div>
                 </div>
-
-                <div class="offer-card">
-                    <div class="offer-image">Aventura Tropical</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Aventura Tropical</h3>
-                        <p class="offer-description">Praias paradisíacas e experiências inesquecíveis</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€799</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">📚</div>
+                    <div class="benefit-title">Material Exclusivo</div>
+                    <div class="benefit-text">PDFs, templates, planilhas e ferramentas prontas para usar</div>
                 </div>
-
-                <div class="offer-card">
-                    <div class="offer-image">Réveillon 2026</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Réveillon 2026</h3>
-                        <p class="offer-description">Celebre em grande estilo o início de 2026</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€899</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">🎥</div>
+                    <div class="benefit-title">Vídeo Aulas</div>
+                    <div class="benefit-text">Mais de 50 horas de conteúdo gravado em alta qualidade</div>
                 </div>
-
-                <div class="offer-card">
-                    <div class="offer-image">Mercados de Natal</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Mercados de Natal</h3>
-                        <p class="offer-description">Viva a magia do Natal nas cidades europeias</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€549</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">💬</div>
+                    <div class="benefit-title">Suporte VIP</div>
+                    <div class="benefit-text">Grupo exclusivo no WhatsApp com suporte direto</div>
                 </div>
-
-                <div class="offer-card">
-                    <div class="offer-image">Escapada Todo Incluído</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Escapada Todo Incluído</h3>
-                        <p class="offer-description">Relaxe sem preocupações com tudo incluído</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€699</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">🎁</div>
+                    <div class="benefit-title">Bônus Especiais</div>
+                    <div class="benefit-text">5 cursos complementares de presente (valor R$ 2.500)</div>
                 </div>
-
-                <div class="offer-card">
-                    <div class="offer-image">Eco-Aventura</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Eco-Aventura</h3>
-                        <p class="offer-description">Explore a natureza de forma sustentável</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€649</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-icon">🔄</div>
+                    <div class="benefit-title">Atualizações</div>
+                    <div class="benefit-text">Acesso vitalício com todas as atualizações futuras</div>
                 </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#comprar" class="cta-button">👉 GARANTIR MINHA VAGA COM DESCONTO!</a>
+            </div>
+        </div>
+    </section>
 
-                <div class="offer-card">
-                    <div class="offer-image">Caribe Dreams</div>
-                    <div class="offer-content">
-                        <h3 class="offer-title">Caribe Dreams</h3>
-                        <p class="offer-description">Águas cristalinas e praias de areia branca</p>
-                        <div class="offer-price">
-                            <div>
-                                <div class="price">€999</div>
-                                <div class="price-label">por pessoa</div>
-                            </div>
-                        </div>
-                    </div>
+    <!-- Urgency Section -->
+    <section class="urgency-section">
+        <div class="urgency-text">⚠️ NÃO PERCA ESSA CHANCE!</div>
+        <p style="font-size: 1.8rem; margin-bottom: 30px;">Essa oferta é por tempo limitado e as vagas estão acabando!</p>
+        <div class="stock-alert">
+            Apenas <span class="number" id="stock2">23</span> vagas restantes
+        </div>
+        <a href="#comprar" class="cta-button">👉 QUERO COMEÇAR AGORA!</a>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <h2>⭐ VEJA O QUE NOSSOS ALUNOS DIZEM:</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-text">
+                    "Mudou completamente minha vida! Em 30 dias já estava tendo resultados incríveis. Recomendo demais!"
+                </div>
+                <div class="testimonial-author">— Maria Silva</div>
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-text">
+                    "Melhor investimento que já fiz! O método funciona mesmo e o suporte é excelente. Vale cada centavo!"
+                </div>
+                <div class="testimonial-author">— João Santos</div>
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-text">
+                    "Estava cético no início, mas os resultados falam por si. Já recuperei o investimento na primeira semana!"
+                </div>
+                <div class="testimonial-author">— Pedro Oliveira</div>
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee -->
+    <section class="guarantee">
+        <h2 style="font-size: 3rem; margin-bottom: 40px; color: #00ff00;">✅ GARANTIA BLINDADA DE 30 DIAS!</h2>
+        <div class="guarantee-badge">
+            100%<br>GARANTIDO
+        </div>
+        <div class="guarantee-text">
+            Se em 30 dias você não estiver satisfeito, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso!
+        </div>
+        <a href="#comprar" class="cta-button">👉 COMEÇAR AGORA SEM RISCO!</a>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <h2>❓ PERGUNTAS FREQUENTES</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    Como funciona o acesso?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Após a confirmação do pagamento, você recebe login e senha imediatamente no seu e-mail para acessar a área de membros.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Por quanto tempo tenho acesso?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    O acesso é vitalício! Você pode assistir quantas vezes quiser, quando quiser, de qualquer dispositivo.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    E se eu não gostar?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Você tem 30 dias de garantia incondicional. Basta solicitar o reembolso e devolvemos 100% do valor pago.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Funciona para iniciantes?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Sim! O método foi desenvolvido justamente para quem está começando do zero. Tudo explicado passo a passo.
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Destinations Section -->
-    <section class="destinations" id="destinos">
-        <div class="container">
-            <h2 class="section-title">Já Planeou a Sua Viagem?</h2>
-            <p class="section-subtitle">Escolha o seu destino e comece a sua aventura</p>
-            
-            <div class="destinations-grid">
-                <div class="destination-card">África</div>
-                <div class="destination-card">Ásia</div>
-                <div class="destination-card">América</div>
-                <div class="destination-card">Europa</div>
-                <div class="destination-card">Oceania</div>
-                <div class="destination-card">Caraíbas</div>
-            </div>
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <h2>🔥 ÚLTIMA CHANCE!</h2>
+        <p style="font-size: 2rem; margin-bottom: 30px;">Não deixe essa oportunidade escapar!</p>
+        <a href="#comprar" class="cta-button">👉 GARANTIR MINHA VAGA AGORA!</a>
+        <div class="stock-alert" style="margin-top: 40px;">
+            ⏰ Oferta expira em <span class="number" id="finalTimer">14:59</span> minutos
         </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="features">
-        <div class="container">
-            <h2 class="section-title">Viajar Com A Viagens dos Sonhos</h2>
-            <p class="section-subtitle">Razões para confiar em nós</p>
-            
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">💰</div>
-                    <h3 class="feature-title">Os Melhores Preços</h3>
-                    <p class="feature-description">Oferecemos as melhores tarifas do mercado com garantia de preço mais baixo</p>
-                </div>
+    <!-- Sticky Bar -->
+    <div class="sticky-bar">
+        <div class="sticky-bar-text">🔥 Não perca! Vagas limitadas!</div>
+        <a href="#comprar" class="sticky-bar-btn">COMPRAR AGORA</a>
+    </div>
 
-                <div class="feature-card">
-                    <div class="feature-icon">✈️</div>
-                    <h3 class="feature-title">Viagens à Medida</h3>
-                    <p class="feature-description">Personalizamos cada detalhe da sua viagem de acordo com as suas preferências</p>
-                </div>
+    <script>
+        // Countdown Timer
+        function startCountdown() {
+            const countdownDate = new Date().getTime() + (2 * 60 * 60 * 1000); // 2 horas
 
-                <div class="feature-card">
-                    <div class="feature-icon">🛡️</div>
-                    <h3 class="feature-title">Atendimento Personalizado</h3>
-                    <p class="feature-description">Suporte 24/7 com equipa dedicada durante toda a sua jornada</p>
-                </div>
-            </div>
-        </div>
-    </section>
+            const x = setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countdownDate - now;
 
-    <!-- Newsletter Section -->
-    <section class="newsletter" id="contato">
-        <div class="container">
-            <h2 class="section-title">Este Natal Faça Alguém Feliz!</h2>
-            <p class="section-subtitle">Ofereça Cheques Viagem</p>
-            
-            <form class="newsletter-form">
-                <input type="text" class="newsletter-input" placeholder="Nome">
-                <input type="email" class="newsletter-input" placeholder="E-mail">
-                <button type="button" class="newsletter-button">Subscrever</button>
-            </form>
-        </div>
-    </section>
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Sobre Nós</h3>
-                <p>A Viagens dos Sonhos é a sua agência de confiança há mais de 20 anos, tornando realidade as viagens dos seus sonhos.</p>
-            </div>
+                document.getElementById("hours").innerHTML = String(hours).padStart(2, '0');
+                document.getElementById("minutes").innerHTML = String(minutes).padStart(2, '0');
+                document.getElementById("seconds").innerHTML = String(seconds).padStart(2, '0');
 
-            <div class="footer-section">
-                <h3>Links Úteis</h3>
-                <ul>
-                    <li><a href="#ofertas">Ofertas Especiais</a></li>
-                    <li><a href="#destinos">Destinos</a></li>
-                    <li><a href="#pacotes">Pacotes</a></li>
-                    <li><a href="#">Termos e Condições</a></li>
-                </ul>
-            </div>
+                if (distance < 0) {
+                    clearInterval(x);
+                    location.reload();
+                }
+            }, 1000);
+        }
 
-            <div class="footer-section">
-                <h3>Contato</h3>
-                <ul>
-                    <li>📞 +351 123 456 789</li>
-                    <li>✉️ info@viagensdossonhos.pt</li>
-                    <li>📍 Lisboa, Portugal</li>
-                    <li>🕒 Seg-Sex: 9h-19h</li>
-                </ul>
-            </div>
+        // Stock Counter
+        function updateStock() {
+            let stock = 23;
+            setInterval(() => {
+                if (stock > 5 && Math.random() > 0.7) {
+                    stock--;
+                    document.getElementById("stock").innerHTML = stock;
+                    document.getElementById("stock2").innerHTML = stock;
+                }
+            }, 10000); // Reduz a cada 10 segundos aleatoriamente
+        }
 
-            <div class="footer-section">
-                <h3>Siga-nos</h3>
-                <ul>
-                    <li><a href="#">Facebook</a></li>
-                    <li><a href="#">Instagram</a></li>
-                    <li><a href="#">Twitter</a></li>
-                    <li><a href="#">YouTube</a></li>
-                </ul>
-            </div>
-        </div>
+        // Final Timer
+        function updateFinalTimer() {
+            let minutes = 14;
+            let seconds = 59;
 
-        <div class="footer-bottom">
-            <p>&copy; 2025 Viagens dos Sonhos. Todos os direitos reservados.</p>
-        </div>
-    </footer>
+            setInterval(() => {
+                if (seconds === 0) {
+                    if (minutes === 0) {
+                        minutes = 14;
+                        seconds = 59;
+                    } else {
+                        minutes--;
+                        seconds = 59;
+                    }
+                } else {
+                    seconds--;
+                }
+                
+                document.getElementById("finalTimer").innerHTML = 
+                    String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+            }, 1000);
+        }
+
+        // Fade in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationDelay = '0.2s';
+                }
+            });
+        });
+
+        fadeElements.forEach(element => observer.observe(element));
+
+        // Initialize
+        startCountdown();
+        updateStock();
+        updateFinalTimer();
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isVisible = answer.style.display === 'block';
+                
+                // Close all answers
+                document.querySelectorAll('.faq-answer').forEach(a => a.style.display = 'none');
+                
+                // Toggle current answer
+                answer.style.display = isVisible ? 'none' : 'block';
+                question.querySelector('span').textContent = isVisible ? '+' : '-';
+            });
+        });
+
+        // Initially hide all answers
+        document.querySelectorAll('.faq-answer').forEach(answer => {
+            answer.style.display = 'none';
+        });
+    </script>
 </body>
 </html>
